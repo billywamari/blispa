@@ -81,7 +81,7 @@ const schema = {
 };
 ---
 
-<Layout title={p.title} description={p.description}>
+<Layout title={p.title} description={p.description} noFloat>
   <script type="application/ld+json" set:html={JSON.stringify(schema)} />
 
   <section class="relative overflow-hidden border-b border-gold-800/30 bg-ink">
