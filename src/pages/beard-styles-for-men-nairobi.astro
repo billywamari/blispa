@@ -1,0 +1,98 @@
+---
+import ServicePage from "../components/ServicePage.astro";
+import image from "../assets/gallery/beard-01.jpg";
+import g0 from "../assets/gallery/beard-01.jpg";
+import g1 from "../assets/gallery/shave-01.jpg";
+import g2 from "../assets/gallery/shave-02.jpg";
+const data = {
+ "title": "Beard Styles for Men, Nairobi",
+ "description": "Beard styles Blispa barbers shape most in Nairobi CBD: short boxed beard, full beard, goatee and clean shave. Beard cut KSh 500, beard razor KSh 700.",
+ "kicker": "Style guide",
+ "h1": "Beard Styles for Men in",
+ "h1Gold": "Nairobi",
+ "hook": "Is your beard working for your face or against it?",
+ "intro": "A beard cut at Blispa costs KSh 500 and a beard razor line up costs KSh 700. These are popular beard shapes at Blispa on Kenyatta Avenue.",
+ "imageAlt": "Beard shaping at Blispa Barbershop Nairobi",
+ "serviceName": "Beard trim in Nairobi CBD",
+ "priceLow": 500,
+ "priceHigh": 1000,
+ "prices": [
+  {
+   "name": "Beard cut",
+   "time": "30 min",
+   "price": "KSh 500"
+  },
+  {
+   "name": "Beard razor",
+   "time": "30 min",
+   "price": "KSh 700"
+  },
+  {
+   "name": "Beard dye",
+   "time": "30 min",
+   "price": "KSh 1,000"
+  }
+ ],
+ "blocks": [
+  {
+   "h2": "Short boxed beard",
+   "paras": [
+    "Neat lines on the cheeks and neck. The office favourite."
+   ]
+  },
+  {
+   "h2": "Full beard",
+   "paras": [
+    "Grown out and shaped every two weeks so it never looks wild."
+   ]
+  },
+  {
+   "h2": "Goatee",
+   "paras": [
+    "Chin and moustache only. Good for a round face."
+   ]
+  },
+  {
+   "h2": "Clean shave",
+   "paras": [
+    "A hot towel shave with a straight razor. Smooth for days."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How much is a beard trim in Nairobi CBD?",
+   "a": "At Blispa a beard cut is KSh 500 and a beard razor line up is KSh 700."
+  },
+  {
+   "q": "How do I stop razor bumps?",
+   "a": "Ask for a hot towel shave and a facial. Blispa barbers also advise on aftercare."
+  }
+ ],
+ "related": [
+  {
+   "href": "/beard-trim-nairobi/",
+   "label": "Beard trim"
+  },
+  {
+   "href": "/hot-towel-shave-nairobi/",
+   "label": "Hot towel shave"
+  },
+  {
+   "href": "/razor-bumps-help-nairobi/",
+   "label": "Razor bumps help"
+  },
+  {
+   "href": "/haircut-styles-for-men-nairobi/",
+   "label": "Haircut styles"
+  },
+  {
+   "href": "/price-list/",
+   "label": "Full price list"
+  }
+ ],
+ "waText": "Hi Blispa, I would like to book a beard trim."
+};
+---
+
+<ServicePage {...data} image={image} gallery={[g0, g1, g2]} />

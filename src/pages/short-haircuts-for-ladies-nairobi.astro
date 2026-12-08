@@ -1,0 +1,88 @@
+---
+import ServicePage from "../components/ServicePage.astro";
+import image from "../assets/video-posters/precision-bob-cut.jpg";
+import g0 from "../assets/gallery/cut-02.jpg";
+import g1 from "../assets/gallery/cut-03.jpg";
+import g2 from "../assets/gallery/fade-03.jpg";
+const data = {
+ "title": "Short Haircuts for Ladies, Nairobi",
+ "description": "Short haircuts for ladies at Blispa, Nairobi CBD: fresh cut, fade, coloured cut and texturizer. Ladies fresh cut KSh 1,500, cut and colour KSh 3,000.",
+ "kicker": "Style guide",
+ "h1": "Short Haircuts for Ladies in",
+ "h1Gold": "Nairobi",
+ "hook": "Thinking of going short but scared of regretting it?",
+ "intro": "A ladies fresh cut at Blispa costs KSh 1,500. A cut with colour costs KSh 3,000. Blispa barbers cut women every day in Superior Centre, Kenyatta Avenue.",
+ "imageAlt": "Short haircut for ladies at Blispa Nairobi",
+ "serviceName": "Ladies haircut in Nairobi CBD",
+ "priceLow": 1000,
+ "priceHigh": 3000,
+ "prices": [
+  {
+   "name": "Ladies fresh cut",
+   "time": "45 min",
+   "price": "KSh 1,500"
+  },
+  {
+   "name": "Plain texturizer",
+   "time": "45 min",
+   "price": "KSh 1,000"
+  },
+  {
+   "name": "Ladies haircut and colour",
+   "time": "60 min",
+   "price": "KSh 3,000"
+  }
+ ],
+ "blocks": [
+  {
+   "h2": "Low cut",
+   "paras": [
+    "Even all over. Easy mornings and no salon days."
+   ]
+  },
+  {
+   "h2": "Ladies fade",
+   "paras": [
+    "Short sides with a little length on top. Bold and neat."
+   ]
+  },
+  {
+   "h2": "Coloured short cut",
+   "paras": [
+    "Add honey blonde or a bold colour to a short cut. Send a photo first."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Do you cut ladies' hair at Blispa?",
+   "a": "Yes. A ladies fresh cut costs KSh 1,500."
+  },
+  {
+   "q": "How much is a ladies cut with colour?",
+   "a": "KSh 3,000 for the cut and colour together."
+  }
+ ],
+ "related": [
+  {
+   "href": "/ladies-haircut-nairobi/",
+   "label": "Ladies barber shop"
+  },
+  {
+   "href": "/hair-colour-nairobi/",
+   "label": "Hair colour"
+  },
+  {
+   "href": "/hair-dye-price-nairobi/",
+   "label": "Hair dye price"
+  },
+  {
+   "href": "/price-list/",
+   "label": "Full price list"
+  }
+ ],
+ "waText": "Hi Blispa, I would like to book a ladies haircut."
+};
+---
+
+<ServicePage {...data} image={image} gallery={[g0, g1, g2]} />

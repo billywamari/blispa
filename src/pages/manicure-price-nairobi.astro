@@ -1,0 +1,77 @@
+---
+import ServicePage from "../components/ServicePage.astro";
+import image from "../assets/gallery/gallery-08.jpg";
+import g0 from "../assets/gallery/pedicure-01.jpg";
+import g1 from "../assets/gallery/gallery-09.jpg";
+import g2 from "../assets/gallery/interior-01.jpg";
+const data = {
+ "title": "Manicure Price in Nairobi CBD",
+ "description": "Manicure prices at Blispa, Nairobi CBD: nail cut KSh 400, manicure from KSh 700, full manicure KSh 1,500. Walk in or book on WhatsApp.",
+ "kicker": "Manicure prices",
+ "h1": "Manicure Price in",
+ "h1Gold": "Nairobi CBD",
+ "hook": "Shaking hands at a big meeting this week? Your nails will be noticed.",
+ "intro": "A manicure at Blispa starts from KSh 700. A full manicure costs KSh 1,500 and takes about 40 minutes. Blispa is in Superior Centre on Kenyatta Avenue.",
+ "imageAlt": "Manicure at Blispa Spa Nairobi",
+ "serviceName": "Manicure in Nairobi CBD",
+ "priceLow": 400,
+ "priceHigh": 1500,
+ "prices": [
+  {
+   "name": "Nail cut",
+   "time": "15 min",
+   "price": "KSh 400"
+  },
+  {
+   "name": "Manicure",
+   "time": "from 25 min",
+   "price": "from KSh 700"
+  },
+  {
+   "name": "Full manicure",
+   "time": "40 min",
+   "price": "KSh 1,500"
+  }
+ ],
+ "blocks": [
+  {
+   "h2": "Quick tidy or full manicure?",
+   "paras": [
+    "A nail cut at KSh 400 is the lunch hour fix.",
+    "The full manicure at KSh 1,500 adds cuticle care, a hand scrub and a short hand massage."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How much for a manicure in Nairobi CBD?",
+   "a": "At Blispa a manicure starts from KSh 700 and a full manicure is KSh 1,500."
+  },
+  {
+   "q": "Do you do manicures for men?",
+   "a": "Yes. Men book manicures at Blispa too."
+  }
+ ],
+ "related": [
+  {
+   "href": "/manicure-nairobi-cbd/",
+   "label": "Manicure in Nairobi CBD"
+  },
+  {
+   "href": "/pedicure-price-nairobi/",
+   "label": "Pedicure price"
+  },
+  {
+   "href": "/pedicure-manicure-nairobi-cbd/",
+   "label": "Pedicure and manicure"
+  },
+  {
+   "href": "/price-list/",
+   "label": "Full price list"
+  }
+ ],
+ "waText": "Hi Blispa, I would like to book a manicure."
+};
+---
+
+<ServicePage {...data} image={image} gallery={[g0, g1, g2]} />

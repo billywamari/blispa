@@ -1,0 +1,111 @@
+---
+import ServicePage from "../components/ServicePage.astro";
+import image from "../assets/video-posters/spa-lounge.jpg";
+import g0 from "../assets/gallery/interior-02.jpg";
+import g1 from "../assets/gallery/pedicure-01.jpg";
+import g2 from "../assets/gallery/gallery-06.jpg";
+const data = {
+ "title": "Spa Prices in Nairobi CBD",
+ "description": "Blispa spa prices in Nairobi CBD: massage from KSh 2,000, body scrub KSh 3,500, facial KSh 2,500, pedicure KSh 2,000. Packages from KSh 4,200.",
+ "kicker": "Spa price list",
+ "h1": "Spa Prices in",
+ "h1Gold": "Nairobi CBD",
+ "hook": "Need a spa day that does not need a whole day?",
+ "intro": "Blispa Spa sits next to the barbershop in Superior Centre, Kenyatta Avenue. A back massage starts at KSh 2,000 and a full Blispa Day package costs KSh 12,700. All spa prices are listed here.",
+ "imageAlt": "Spa lounge at Blispa Nairobi CBD",
+ "serviceName": "Spa in Nairobi CBD",
+ "priceLow": 1000,
+ "priceHigh": 12700,
+ "prices": [
+  {
+   "name": "Back massage",
+   "time": "45 min",
+   "price": "KSh 2,000"
+  },
+  {
+   "name": "Full body massage",
+   "time": "60 min",
+   "price": "KSh 3,500"
+  },
+  {
+   "name": "Deep tissue massage",
+   "time": "80 min",
+   "price": "KSh 4,500"
+  },
+  {
+   "name": "Body scrub",
+   "time": "60 min",
+   "price": "KSh 3,500"
+  },
+  {
+   "name": "Coffee body scrub",
+   "time": "80 min",
+   "price": "KSh 4,000"
+  },
+  {
+   "name": "Full facial",
+   "time": "30 min",
+   "price": "KSh 2,500"
+  },
+  {
+   "name": "Pedicure",
+   "time": "60 min",
+   "price": "KSh 2,000"
+  },
+  {
+   "name": "Executive Reset package",
+   "time": "",
+   "price": "KSh 4,200"
+  },
+  {
+   "name": "Full Blispa Day package",
+   "time": "",
+   "price": "KSh 12,700"
+  }
+ ],
+ "blocks": [
+  {
+   "h2": "Build your own spa visit",
+   "paras": [
+    "Pick one service or stack two. A massage plus a pedicure comes to KSh 5,500.",
+    "Short on time? Ask for two therapists at once on WhatsApp."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How much is a spa day in Nairobi CBD?",
+   "a": "At Blispa the Full Blispa Day package costs KSh 12,700 at menu prices."
+  },
+  {
+   "q": "How much is a full body scrub?",
+   "a": "A 60 minute body scrub costs KSh 3,500."
+  }
+ ],
+ "related": [
+  {
+   "href": "/spa-nairobi-cbd/",
+   "label": "Spa in Nairobi CBD"
+  },
+  {
+   "href": "/spa-packages-nairobi/",
+   "label": "Spa packages"
+  },
+  {
+   "href": "/massage-prices-nairobi/",
+   "label": "Massage prices"
+  },
+  {
+   "href": "/facial-price-nairobi/",
+   "label": "Facial price"
+  },
+  {
+   "href": "/price-list/",
+   "label": "Full price list"
+  }
+ ],
+ "waText": "Hi Blispa, I would like to book a spa visit."
+};
+---
+
+<ServicePage {...data} image={image} gallery={[g0, g1, g2]} />

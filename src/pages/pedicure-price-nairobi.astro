@@ -1,0 +1,96 @@
+---
+import ServicePage from "../components/ServicePage.astro";
+import image from "../assets/gallery/pedicure-01.jpg";
+import g0 from "../assets/gallery/pedicure-01.jpg";
+import g1 from "../assets/gallery/interior-01.jpg";
+import g2 from "../assets/gallery/gallery-08.jpg";
+const data = {
+ "title": "Pedicure Price in Nairobi CBD",
+ "description": "How much is a pedicure in Nairobi? At Blispa, Kenyatta Avenue, a pedicure costs KSh 2,000 and a full pedicure KSh 2,500. For men and women.",
+ "kicker": "Pedicure prices",
+ "h1": "Pedicure Price in",
+ "h1Gold": "Nairobi CBD",
+ "hook": "How much is a pedicure in Nairobi? Here is the real number, not a guess.",
+ "intro": "A pedicure at Blispa Barbershop and Spa costs KSh 2,000 for 60 minutes. A full pedicure costs KSh 2,500. Men and women book both, in Superior Centre on Kenyatta Avenue.",
+ "imageAlt": "Pedicure at Blispa Spa Nairobi CBD",
+ "serviceName": "Pedicure in Nairobi CBD",
+ "priceLow": 400,
+ "priceHigh": 2500,
+ "prices": [
+  {
+   "name": "Nail cut",
+   "time": "15 min",
+   "price": "KSh 400"
+  },
+  {
+   "name": "Pedicure",
+   "time": "60 min",
+   "price": "KSh 2,000"
+  },
+  {
+   "name": "Full pedicure",
+   "time": "60 min",
+   "price": "KSh 2,500"
+  },
+  {
+   "name": "Full manicure",
+   "time": "40 min",
+   "price": "KSh 1,500"
+  }
+ ],
+ "blocks": [
+  {
+   "h2": "Pedicure or full pedicure?",
+   "paras": [
+    "The pedicure covers soaking, nail shaping, cuticles and a foot scrub.",
+    "The full pedicure adds more time on hard skin and a longer massage. Pick it if your feet work hard all week."
+   ]
+  },
+  {
+   "h2": "Pedicure for men",
+   "paras": [
+    "Men book pedicures at Blispa too. Clean tools, a private chair and no awkward questions."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How much is a pedicure in Kenya?",
+   "a": "Prices vary by salon. At Blispa in Nairobi CBD a pedicure is KSh 2,000 and a full pedicure is KSh 2,500."
+  },
+  {
+   "q": "Do men get pedicures at Blispa?",
+   "a": "Yes. Men book pedicures at Blispa too."
+  },
+  {
+   "q": "Can I get a pedicure and manicure together?",
+   "a": "Yes. A full pedicure and full manicure together come to KSh 4,000."
+  }
+ ],
+ "related": [
+  {
+   "href": "/pedicure-manicure-nairobi-cbd/",
+   "label": "Pedicure and manicure"
+  },
+  {
+   "href": "/mens-pedicure-nairobi/",
+   "label": "Pedicure for men"
+  },
+  {
+   "href": "/manicure-price-nairobi/",
+   "label": "Manicure price"
+  },
+  {
+   "href": "/spa-prices-nairobi/",
+   "label": "Spa prices"
+  },
+  {
+   "href": "/price-list/",
+   "label": "Full price list"
+  }
+ ],
+ "waText": "Hi Blispa, I would like to book a pedicure."
+};
+---
+
+<ServicePage {...data} image={image} gallery={[g0, g1, g2]} />
