@@ -9,6 +9,7 @@ import shareImage from "../assets/gallery/interior-01.jpg";
 interface Props {
   title: string;
   description?: string;
+  noFloat?: boolean;
 }
 
 const SITE = "https://blispabarbershop.co.ke";
@@ -136,5 +137,30 @@ const business = {
     </main>
     <Footer />
     <FullscreenVideoViewer />
+    {!Astro.props.noFloat && (
+      <a
+        href="https://wa.me/254746200969?text=Hi%20Blispa%2C%20I%20would%20like%20to%20book."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="bl-wa-float fixed bottom-5 right-5 z-40 flex items-center gap-2 rounded-full bg-[#25D366] px-5 py-3 text-sm font-semibold text-white shadow-lg"
+        aria-label="Book on WhatsApp"
+      >
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.4 13.4 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3M12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8m8.4-18.2A11.8 11.8 0 0 0 1.8 17.8L.1 24l6.4-1.7A11.8 11.8 0 0 0 12 23.7 11.8 11.8 0 0 0 20.4 3.6"/></svg>
+        Book on WhatsApp
+      </a>
+    )}
+    <script is:inline>
+      (function () {
+        var page = location.origin + location.pathname;
+        document.querySelectorAll('a[href*="wa.me/"]').forEach(function (a) {
+          var h = a.getAttribute("href");
+          if (h.indexOf("text=") > -1) {
+            if (h.indexOf(encodeURIComponent(page)) === -1 && h.indexOf("from%20http") === -1) a.setAttribute("href", h + encodeURIComponent(" (from " + page + ")"));
+          } else {
+            a.setAttribute("href", h.split("?")[0] + "?text=" + encodeURIComponent("Hi Blispa, I would like to book. (from " + page + ")"));
+          }
+        });
+      })();
+    </script>
   </body>
 </html>
