@@ -41,7 +41,7 @@ const watchTheWorkClips = [
   { src: "/videos/precision-bob-cut.mp4", poster: posterBobCut, label: "Precision Bob Cut" },
   { src: "/videos/hot-towel-shave.mp4", poster: posterShave, label: "Hot Towel Ritual" },
   { src: "/videos/style-showcase.mp4", poster: posterStyleShowcase, label: "A Session, Start to Finish" },
-  { src: "/videos/facial-selfcare.mp4", poster: posterFacial, label: "Self-Care: Facial & Skin TLC" },
+  { src: "/videos/facial-selfcare.mp4", poster: posterFacial, label: "Facial and skin care" },
   { src: "/videos/meet-the-team.mp4", poster: posterMeetTeam, label: "Say Hi to the Front Desk" },
   { src: "/videos/hands-massage.mp4", poster: posterMassage, label: "Gentle Hands for a Gentleman" },
   { src: "/videos/blispa-event.mp4", poster: posterEvent, label: "Blispa at the Kadallas Experience" },
@@ -50,24 +50,24 @@ const watchTheWorkPlaylist = watchTheWorkClips.map((c) => ({ src: c.src, poster:
 
 const highlights = [
   {
-    title: "Styling & Cuts",
-    copy: "This is where most people meet us — a skin fade that fades right, a taper that actually tapers, cornrows and braids laid with patience, and locs treated like the investment they are. We don't rush the line-up. We check it in three mirrors before you do.",
+    title: "Styling and Cuts",
+    copy: "Most people meet us here. Skin fades, tapers, cornrows, braids and locs, all done slowly. We check the line in three mirrors before you look.",
     img: fade01,
   },
   {
-    title: "Spa & Self-Care",
-    copy: "The part of the shop most barbershops forget to build. Warm-water pedicure chairs, real manicure stations, facials that actually cleanse instead of just moisturizing, and massage that unknots the shoulders you've been carrying your whole week in.",
+    title: "Spa and Self Care",
+    copy: "The part most barbershops forget to build. Warm water pedicure chairs, proper manicure stations, deep cleansing facials and massage for the shoulders that carried your whole week.",
     img: pedicure01,
   },
   {
-    title: "Shaves & Grooming",
-    copy: "Hot towel first, always. Then the straight razor does the rest — beard lines sharp enough to see from across the room, heads shaved to a clean shine, and grey blended so well nobody has to ask.",
+    title: "Shaves and Grooming",
+    copy: "Hot towel first, always. Then the straight razor. Sharp beard lines, clean head shaves and grey blended so well nobody asks.",
     img: shave02,
   },
 ];
 
 const stats = [
-  { value: "5.0★", label: "Client Rating" },
+  { value: "4.9★", label: "Google Rating" },
   { value: "10+", label: "Services Offered" },
   { value: "50,000+", label: "Clients Served" },
 ];
@@ -75,29 +75,30 @@ const stats = [
 const journey = [
   {
     step: "01",
-    title: "You walk in (or WhatsApp first)",
-    copy: "No stiff booking forms. Message us on WhatsApp with what you want — or just show up. Either way, someone greets you at the door and points you to a chair, not a waiting room full of strangers.",
+    title: "Walk in or WhatsApp first",
+    copy: "Message us on WhatsApp with what you want, or just show up. Someone greets you at the door and walks you to a chair.",
     img: interior01,
   },
   {
     step: "02",
     title: "We talk before we touch",
-    copy: "Every session starts with a real conversation — your hair type, what's grown out, what you're bored of, what you saw on Instagram that you actually want (or definitely don't). We'd rather ask twice than guess once.",
+    copy: "Every session starts with a chat. Your hair, what has grown out and the look you saved on Instagram. We would rather ask twice than guess once.",
     img: gallery02,
   },
   {
     step: "03",
-    title: "The work happens slowly, on purpose",
-    copy: "Fades are cut in stages, not rushed in one pass. Beards are shaped, then re-checked. Locs are parted with a comb, not eyeballed. You'll notice the pace the moment you sit down — it's unhurried because rushing is how bad haircuts happen.",
+    title: "The work is slow on purpose",
+    copy: "Fades are cut in stages. Beards are shaped and checked again. Locs are parted with a comb. Rushing is how bad haircuts happen.",
     img: cut03,
   },
   {
     step: "04",
     title: "You leave looking like you meant it",
-    copy: "A last pass with the mirror, product recommendations if you want them, and a straight answer on when to come back in. No upsells you didn't ask for.",
+    copy: "A last look in the mirror, product tips if you ask and an honest answer on when to come back.",
     img: gallery09,
   },
 ];
+import { ZONES, ksh } from "../data/mobile";
 ---
 
 <Layout title="Home">
@@ -114,7 +115,7 @@ const journey = [
         { src: "/videos/style-showcase.mp4", poster: posterStyleShowcase, label: "A Session, Start to Finish" },
         { src: "/videos/hands-massage.mp4", poster: posterMassage, label: "Gentle Hands for a Gentleman" },
         { src: "/videos/wash-relax.mp4", poster: posterWash, label: "Where Style Meets Relaxation" },
-        { src: "/videos/facial-selfcare.mp4", poster: posterFacial, label: "Self-Care: Facial & Skin TLC" },
+        { src: "/videos/facial-selfcare.mp4", poster: posterFacial, label: "Facial and skin care" },
         { src: "/videos/meet-the-team.mp4", poster: posterMeetTeam, label: "Say Hi to the Front Desk" },
         { src: "/videos/satisfaction.mp4", poster: posterSatisfaction, label: "Satisfaction Guaranteed" },
         { src: "/videos/bold-color.mp4", poster: posterBold, label: "Let's Go Bold" },
@@ -127,27 +128,21 @@ const journey = [
 
     <div class="relative mx-auto grid max-w-6xl items-center gap-10 px-5 pb-16 pt-16 md:grid-cols-2 md:gap-12 md:pb-24 md:pt-24">
       <div>
-        <p class="font-display text-sm uppercase tracking-[0.35em] text-gold-400">Nairobi's Premier Grooming Lounge</p>
+        <p class="font-display text-sm uppercase tracking-[0.35em] text-gold-400">Sharp cuts. Smooth skin. Total self care.</p>
         <h1 class="mt-4 font-display text-4xl font-semibold leading-tight text-cream sm:text-5xl md:text-6xl">
-          Sharp Cuts. <span class="text-gold-gradient">Smooth Skin.</span> Total Self-Care.
+          Executive Barbershop <span class="text-gold-gradient">and Spa</span> in Nairobi CBD
         </h1>
         <p class="mt-6 text-base leading-relaxed text-cream/70 md:hidden">
-          Blispa Barbershop &amp; Spa blends expert barbering with spa-grade relaxation — styling, locs, shaves,
-          massages, facials, manicures and pedicures, all under one gold-lit roof. Get a fresh fade at 6pm and
-          a pedicure at 6:30, without crossing the street.
+          Haircuts, locs, shaves, massage, facials and pedicures on one floor of Superior Centre. Get a fade at 6pm and a pedicure at 6:30 without crossing the street.
         </p>
         <p class="mt-4 text-base leading-relaxed text-cream/60 md:hidden">
-          No rushed cuts, no guesswork on the beard line — just barbers who treat your hour like it matters.
+          No rushed cuts. No guessing on the beard line. Busy? We also come to your home, office or hotel.
         </p>
         <p class="mt-6 hidden text-base leading-relaxed text-cream/70 md:block md:text-lg">
-          Blispa Barbershop &amp; Spa blends expert barbering with spa-grade relaxation — styling, locs, shaves,
-          massages, facials, manicures and pedicures, all under one gold-lit roof on the 4th floor of Superior
-          Centre. We built the kind of place where you can get a fresh fade at 6pm and a pedicure at 6:30, without
-          crossing the street.
+          Haircuts, locs, shaves, massage, facials, manicures and pedicures, all on the 4th floor of Superior Centre on Kenyatta Avenue. Get a fresh fade at 6pm and a pedicure at 6:30 without crossing the street.
         </p>
         <p class="mt-4 hidden text-base leading-relaxed text-cream/60 md:block">
-          No rushed fifteen-minute cuts. No guesswork on the beard line. Just barbers and therapists who treat the
-          hour you give them like it matters — because it's the hour you get to feel like yourself again.
+          No rushed cuts. No guessing on the beard line. Barbers and therapists who treat your hour like it matters. Short on time? Blispa also comes to your home, office or hotel from KSh 5,000.
         </p>
 
         <div class="mt-9 flex flex-wrap justify-center gap-4 text-center sm:justify-start sm:text-left">
@@ -167,6 +162,7 @@ const journey = [
           >
             Book an Appointment
           </a>
+          <button type="button" data-quote class="rounded-full bg-cream px-7 py-3 text-sm font-semibold text-ink shadow-lg transition-transform hover:scale-105">Get a quote in 20 seconds</button>
           <a
             href="/services"
             class="rounded-full border border-gold-500/60 px-7 py-3 text-sm font-semibold text-cream transition-colors hover:border-gold-300 hover:text-gold-300"
@@ -195,7 +191,7 @@ const journey = [
           { src: "/videos/style-showcase.mp4", poster: posterStyleShowcase, label: "A Session, Start to Finish" },
           { src: "/videos/hands-massage.mp4", poster: posterMassage, label: "Gentle Hands for a Gentleman" },
           { src: "/videos/wash-relax.mp4", poster: posterWash, label: "Where Style Meets Relaxation" },
-          { src: "/videos/facial-selfcare.mp4", poster: posterFacial, label: "Self-Care: Facial & Skin TLC" },
+          { src: "/videos/facial-selfcare.mp4", poster: posterFacial, label: "Facial and skin care" },
           { src: "/videos/meet-the-team.mp4", poster: posterMeetTeam, label: "Say Hi to the Front Desk" },
           { src: "/videos/satisfaction.mp4", poster: posterSatisfaction, label: "Satisfaction Guaranteed" },
           { src: "/videos/bold-color.mp4", poster: posterBold, label: "Let's Go Bold" },
@@ -205,14 +201,43 @@ const journey = [
   </section>
 
   <!-- Highlights -->
+  <!-- We come to you -->
+  <section class="border-y border-gold-800/30 bg-charcoal py-14 md:py-20">
+    <div class="mx-auto max-w-6xl px-5">
+      <div class="grid items-end gap-6 md:grid-cols-[1.3fr_1fr]">
+        <div>
+          <p class="font-display text-sm uppercase tracking-[0.3em] text-gold-400">Home, office and hotel visits</p>
+          <h2 class="mt-3 font-display text-3xl font-semibold text-cream md:text-5xl">No time for town? <span class="text-gold-gradient">We come to you.</span></h2>
+          <p class="mt-4 max-w-2xl text-cream/70">A Blispa barber or therapist comes to your home, office or hotel room with the same tools as the shop. The visit fee includes the first haircut, beard or shave. Massage, facials and pedicures are added at the menu price.</p>
+        </div>
+        <div class="flex flex-wrap gap-3 md:justify-end">
+          <button type="button" data-quote data-where="home" class="rounded-full bg-gradient-to-r from-gold-500 to-gold-300 px-7 py-3.5 text-sm font-semibold text-ink">Get my visit price</button>
+          <a href="/mobile-grooming-nairobi/" class="rounded-full border border-gold-500/60 px-7 py-3.5 text-sm font-semibold text-gold-200">How visits work</a>
+        </div>
+      </div>
+      <div class="mt-8 grid gap-4 md:grid-cols-3">
+        {ZONES.map((z) => (
+          <div class="rounded-2xl border border-gold-800/30 bg-graphite p-6">
+            <p class="text-sm font-semibold text-cream">{z.name}</p>
+            <p class="mt-2 font-display text-3xl text-gold-200">From {ksh(z.from)}</p>
+            <p class="mt-3 text-sm leading-relaxed text-cream/60">{z.note}</p>
+          </div>
+        ))}
+      </div>
+      <div class="mt-6 flex flex-wrap gap-2 text-sm">
+        {[["Office barber","/office-barber-nairobi/"],["Massage at home","/home-massage-nairobi/"],["Pedicure at home","/home-pedicure-manicure-nairobi/"],["Facial at home","/home-facial-nairobi/"],["Couples massage at home","/couples-massage-at-home-nairobi/"],["Kids at home","/home-haircut-for-kids-nairobi/"],["Wedding day at the venue","/wedding-grooming-at-venue-nairobi/"],["Hotel room barber","/hotel-room-barber-nairobi/"]].map(([l,h]) => (
+          <a href={h} class="rounded-full border border-gold-800/50 bg-ink px-4 py-2 text-cream/80 hover:border-gold-400 hover:text-gold-200">{l}</a>
+        ))}
+      </div>
+    </div>
+  </section>
+
   <section class="mx-auto max-w-6xl px-5 py-16 md:py-24">
     <div class="max-w-2xl">
       <p class="font-display text-sm uppercase tracking-[0.3em] text-gold-400">What We Do</p>
-      <h2 class="mt-3 font-display text-3xl font-semibold text-cream md:text-4xl">Grooming, spa &amp; self-care — properly, under one roof</h2>
+      <h2 class="mt-3 font-display text-3xl font-semibold text-cream md:text-4xl">Grooming, spa and self care under one roof</h2>
       <p class="mt-5 leading-relaxed text-cream/65">
-        Most barbershops stop at the haircut. Most spas never touch a beard. We built Blispa because Nairobi
-        needed a place that does both without making you choose — where the same visit can cover your fade,
-        your feet, and your face, and every one of those gets the same level of care.
+        Most barbershops stop at the haircut. Most spas never touch a beard. Blispa does both, so one visit can cover your fade, your feet and your face.
       </p>
     </div>
 
@@ -250,9 +275,7 @@ const journey = [
         <p class="font-display text-sm uppercase tracking-[0.3em] text-gold-400">Watch The Work</p>
         <h2 class="mt-3 font-display text-3xl font-semibold text-cream md:text-4xl">See it happen, not just the result</h2>
         <p class="mt-5 leading-relaxed text-cream/65">
-          Photos show you the finish. These clips show you the process — the fade being cut in stages, the hot
-          towel going on before the razor, the wash that starts every service. Tap a clip to play it, or hover
-          on desktop.
+          Photos show the finish. These clips show the work: the fade cut in stages, the hot towel before the razor and the wash before every service. Tap a clip to play it.
         </p>
       </div>
 
@@ -274,15 +297,10 @@ const journey = [
         <p class="font-display text-sm uppercase tracking-[0.3em] text-gold-400">Step Inside</p>
         <h2 class="mt-3 font-display text-3xl font-semibold text-cream md:text-4xl">A room built to slow you down</h2>
         <p class="mt-5 leading-relaxed text-cream/65">
-          Gold-lit mirrors run the length of the wall. The chairs are the tufted, wide-armed kind you sink into
-          rather than perch on. Somewhere a match is playing on the TV, someone's getting a straight-razor
-          lineup two seats down, and nobody's checking the clock.
+          Gold lit mirrors run along the wall. The chairs are wide and deep. A match plays on the TV and nobody watches the clock.
         </p>
         <p class="mt-4 leading-relaxed text-cream/65">
-          It's not an accident. We designed Blispa around the idea that grooming should feel like a pause in
-          your day, not another errand squeezed between meetings. That's the whole reason the barbershop and
-          the spa share a floor — so the hour you set aside for yourself can actually stretch as far as you
-          need it to.
+          That is on purpose. The barbershop and the spa share a floor so the hour you set aside for yourself can stretch as far as you want.
         </p>
       </div>
     </div>
@@ -294,8 +312,7 @@ const journey = [
       <p class="font-display text-sm uppercase tracking-[0.3em] text-gold-400">What Actually Happens</p>
       <h2 class="mt-3 font-display text-3xl font-semibold text-cream md:text-4xl">A visit to Blispa, start to finish</h2>
       <p class="mt-5 leading-relaxed text-cream/65">
-        If you've never been in, here's exactly what to expect — no surprises, no upsell ambush, no fifteen
-        minutes of small talk before anyone picks up a clipper.
+        First time here? This is exactly what happens, step by step.
       </p>
     </div>
 
@@ -323,8 +340,7 @@ const journey = [
           <p class="font-display text-sm uppercase tracking-[0.3em] text-gold-400">Fresh Cuts Daily</p>
           <h2 class="mt-3 font-display text-3xl font-semibold text-cream md:text-4xl">From the chair</h2>
           <p class="mt-4 leading-relaxed text-cream/65">
-            Every photo below is an actual client, cut by our actual barbers, on an actual Tuesday. No stock
-            photography, no borrowed inspiration boards — just the work, as it left the chair.
+            Every photo below is a real client, cut by Blispa barbers. No stock photos.
           </p>
         </div>
         <a href="/gallery" class="text-sm font-semibold uppercase tracking-wide text-gold-400 hover:text-gold-300">
@@ -348,18 +364,13 @@ const journey = [
       <div>
         <p class="font-display text-sm uppercase tracking-[0.3em] text-gold-400">Why People Come Back</p>
         <h2 class="mt-3 font-display text-3xl font-semibold text-cream md:text-4xl">
-          It's never just a haircut here
+          It is never just a haircut here
         </h2>
         <p class="mt-5 leading-relaxed text-cream/65">
-          Ask any regular why they keep the same seat every few weeks and it's rarely just "the fade is clean."
-          It's that the same barber remembers how you like your edges. It's that nobody's phone is buzzing every
-          two minutes because the shop respects the next client's time as much as yours. It's the small stuff —
-          a hot towel that's actually hot, a chair that reclines all the way back, a straight razor kept sharp
-          enough that you barely feel it move.
+          Ask a regular why they keep coming back. The barber remembers how you like your edges. The towel is hot. The chair reclines all the way. The razor is sharp enough that you barely feel it.
         </p>
         <p class="mt-4 leading-relaxed text-cream/65">
-          We'd rather earn a loyal client over six visits than impress a walk-in once and never see them again.
-          That's the whole business model, honestly.
+          We would rather earn a regular over six visits than impress someone once.
         </p>
       </div>
       <div class="grid grid-cols-2 gap-4">
@@ -406,8 +417,7 @@ const journey = [
       Ready for a <span class="text-gold-gradient">fresh look?</span>
     </h2>
     <p class="mx-auto mt-4 max-w-lg text-cream/65">
-      Walk in or message us ahead of time — Superior Centre, 4th Floor Room K1, Kenyatta Avenue, Nairobi.
-      We'll have a chair ready either way.
+      Walk in or message ahead. Superior Centre, 4th Floor, Room K1, Kenyatta Avenue, Nairobi. Or get a quote and we come to you.
     </p>
     <a
       href="https://wa.me/254746200969"
