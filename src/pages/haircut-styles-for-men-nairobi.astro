@@ -1,0 +1,113 @@
+---
+import ServicePage from "../components/ServicePage.astro";
+import image from "../assets/video-posters/cut-showcase.jpg";
+import g0 from "../assets/gallery/fade-01.jpg";
+import g1 from "../assets/gallery/fade-04.jpg";
+import g2 from "../assets/gallery/cut-01.jpg";
+const data = {
+ "title": "Haircut Styles for Men, Nairobi",
+ "description": "The haircut styles men ask for most at Blispa, Nairobi CBD: skin fade, taper, razor cut, crazy cut and texturizer. Prices from KSh 1,000.",
+ "kicker": "Style guide",
+ "h1": "Haircut Styles for Men in",
+ "h1Gold": "Nairobi",
+ "hook": "Not sure what to ask your barber for? Start here.",
+ "intro": "These are popular cuts at Blispa on Kenyatta Avenue. A plain haircut costs KSh 1,000 and a razor cut costs KSh 1,200. Show your barber this page and point.",
+ "imageAlt": "Men's haircut styles at Blispa Barbershop Nairobi",
+ "serviceName": "Men's haircuts in Nairobi CBD",
+ "priceLow": 1000,
+ "priceHigh": 1500,
+ "prices": [
+  {
+   "name": "Plain haircut",
+   "time": "40 min",
+   "price": "KSh 1,000"
+  },
+  {
+   "name": "Razor cut",
+   "time": "45 min",
+   "price": "KSh 1,200"
+  },
+  {
+   "name": "Crazy cut",
+   "time": "45 min",
+   "price": "KSh 1,500"
+  },
+  {
+   "name": "Plain texturizer",
+   "time": "45 min",
+   "price": "KSh 1,000"
+  }
+ ],
+ "blocks": [
+  {
+   "h2": "Skin fade",
+   "paras": [
+    "Short on the sides, clean down to the skin, more length on top. Sharp for work and weekends. Needs a touch up every two weeks."
+   ]
+  },
+  {
+   "h2": "Taper",
+   "paras": [
+    "Softer than a fade. The sides get shorter slowly. Good for offices that like a neat look."
+   ]
+  },
+  {
+   "h2": "Razor cut",
+   "paras": [
+    "Everything taken down with a razor for a clean shine. Cool on hot days."
+   ]
+  },
+  {
+   "h2": "Crazy cut",
+   "paras": [
+    "Designs, lines and patterns cut into the hair. Bring a photo."
+   ]
+  },
+  {
+   "h2": "Texturizer",
+   "paras": [
+    "Loosens tight curls into waves. Ask your barber if your hair suits it."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the most popular haircut for men in Nairobi?",
+   "a": "Skin fades and tapers are popular picks. Your Blispa barber helps you choose what suits your face."
+  },
+  {
+   "q": "How much is a haircut at Blispa?",
+   "a": "A plain haircut is KSh 1,000 and a razor cut is KSh 1,200."
+  },
+  {
+   "q": "Can I bring a photo of the style I want?",
+   "a": "Yes. Send it on WhatsApp before you come and your barber plans the cut."
+  }
+ ],
+ "related": [
+  {
+   "href": "/skin-fade-nairobi/",
+   "label": "Skin fade"
+  },
+  {
+   "href": "/haircut-prices-nairobi/",
+   "label": "Haircut prices"
+  },
+  {
+   "href": "/texturizer-nairobi/",
+   "label": "Texturizer"
+  },
+  {
+   "href": "/beard-styles-for-men-nairobi/",
+   "label": "Beard styles"
+  },
+  {
+   "href": "/price-list/",
+   "label": "Full price list"
+  }
+ ],
+ "waText": "Hi Blispa, I would like to book a haircut."
+};
+---
+
+<ServicePage {...data} image={image} gallery={[g0, g1, g2]} />

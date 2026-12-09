@@ -3,25 +3,28 @@ import "../styles/global.css";
 import Nav from "../components/Nav.astro";
 import Footer from "../components/Footer.astro";
 import FullscreenVideoViewer from "../components/FullscreenVideoViewer.astro";
+import BookingKit from "../components/BookingKit.astro";
+import { ZONES, AREAS } from "../data/mobile";
 import { getImage } from "astro:assets";
 import shareImage from "../assets/gallery/interior-01.jpg";
 
 interface Props {
   title: string;
   description?: string;
+  noFloat?: boolean;
 }
 
 const SITE = "https://blispabarbershop.co.ke";
 
 const {
   title,
-  description = "Blispa Barbershop & Spa — grooming, spa and self-care in the heart of Nairobi. Styling, locs, shaves, massages, facials, manicures & pedicures.",
+  description = "Blispa Barbershop and Spa on Kenyatta Avenue, Nairobi CBD. Haircuts, locs, shaves, massage, facials, manicures and pedicures. Home and office visits from KSh 5,000.",
 } = Astro.props;
 
 const fullTitle =
   title === "Home"
-    ? "Executive Barbershop & Spa in Nairobi CBD | Blispa Barbershop & Spa"
-    : `${title} | Blispa Barbershop & Spa`;
+    ? "Executive Barbershop and Spa in Nairobi CBD, Open Till 11pm | Blispa"
+    : `${title} | Blispa`;
 
 const path = Astro.url.pathname.replace(/\/+$/, "/");
 const canonical = new URL(path === "" ? "/" : path, SITE).href;
@@ -38,7 +41,8 @@ const business = {
   image: ogUrl,
   logo: ogUrl,
   telephone: "+254746200969",
-  priceRange: "KSh 400 to KSh 4,500",
+  priceRange: "KSh 400 to KSh 9,000",
+  currenciesAccepted: "KES",
   address: {
     "@type": "PostalAddress",
     streetAddress: "Superior Centre, 4th Floor, Room K1, Kenyatta Avenue",
@@ -46,7 +50,18 @@ const business = {
     postalCode: "00100",
     addressCountry: "KE",
   },
-  areaServed: "Nairobi",
+  areaServed: AREAS.map((a) => ({ "@type": "Place", name: `${a.name}, Nairobi` })),
+  hasOfferCatalog: {
+    "@type": "OfferCatalog",
+    name: "Home, office and hotel visits",
+    itemListElement: ZONES.map((z) => ({
+      "@type": "Offer",
+      name: `Home or office visit, ${z.name}`,
+      description: `${z.note}. Includes one haircut, beard or shave.`,
+      priceSpecification: { "@type": "PriceSpecification", price: z.from, minPrice: z.from, priceCurrency: "KES" },
+      itemOffered: { "@type": "Service", name: "Mobile barber and spa visit", url: `${SITE}/mobile-grooming-nairobi/` },
+    })),
+  },
   sameAs: [
     "https://www.instagram.com/blispabarbershopandspa/",
     "https://www.tiktok.com/@blispabarbershops",
@@ -136,5 +151,31 @@ const business = {
     </main>
     <Footer />
     <FullscreenVideoViewer />
+    <BookingKit />
+    {!Astro.props.noFloat && (
+      <a
+        href="https://wa.me/254746200969?text=Hi%20Blispa%2C%20I%20would%20like%20to%20book."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="bl-wa-float fixed bottom-5 right-5 z-40 flex items-center gap-2 rounded-full bg-[#25D366] px-5 py-3 text-sm font-semibold text-white shadow-lg"
+        aria-label="Book on WhatsApp"
+      >
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.4 13.4 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3M12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8m8.4-18.2A11.8 11.8 0 0 0 1.8 17.8L.1 24l6.4-1.7A11.8 11.8 0 0 0 12 23.7 11.8 11.8 0 0 0 20.4 3.6"/></svg>
+        Book on WhatsApp
+      </a>
+    )}
+    <script is:inline>
+      (function () {
+        var page = location.origin + location.pathname;
+        document.querySelectorAll('a[href*="wa.me/"]').forEach(function (a) {
+          var h = a.getAttribute("href");
+          if (h.indexOf("text=") > -1) {
+            if (h.indexOf(encodeURIComponent(page)) === -1 && h.indexOf("from%20http") === -1) a.setAttribute("href", h + encodeURIComponent(" (from " + page + ")"));
+          } else {
+            a.setAttribute("href", h.split("?")[0] + "?text=" + encodeURIComponent("Hi Blispa, I would like to book. (from " + page + ")"));
+          }
+        });
+      })();
+    </script>
   </body>
 </html>

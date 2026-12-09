@@ -1,0 +1,82 @@
+---
+import ServicePage from "../components/ServicePage.astro";
+import image from "../assets/gallery/interior-02.jpg";
+import g0 from "../assets/gallery/interior-01.jpg";
+import g1 from "../assets/gallery/gallery-06.jpg";
+import g2 from "../assets/gallery/gallery-07.jpg";
+const data = {
+ "title": "Waxing Prices in Nairobi CBD",
+ "description": "Waxing prices at Blispa, Nairobi CBD: armpit KSh 1,500, bikini KSh 2,500, full Brazilian KSh 2,500, Manzilian for men KSh 2,500. Private room.",
+ "kicker": "Waxing prices",
+ "h1": "Waxing Prices in",
+ "h1Gold": "Nairobi CBD",
+ "hook": "Want smooth skin without the guesswork on price?",
+ "intro": "Waxing at Blispa is done in a private room by trained therapists. Armpit waxing costs KSh 1,500 and a full Brazilian costs KSh 2,500. Men book the Manzilian at KSh 2,500.",
+ "imageAlt": "Private waxing room at Blispa Spa Nairobi",
+ "serviceName": "Waxing in Nairobi CBD",
+ "priceLow": 1500,
+ "priceHigh": 2500,
+ "prices": [
+  {
+   "name": "Armpit waxing",
+   "time": "15 min",
+   "price": "KSh 1,500"
+  },
+  {
+   "name": "Bikini waxing",
+   "time": "30 min",
+   "price": "KSh 2,500"
+  },
+  {
+   "name": "Full Brazilian waxing",
+   "time": "45 min",
+   "price": "KSh 2,500"
+  },
+  {
+   "name": "Manzilian waxing (men)",
+   "time": "45 min",
+   "price": "KSh 2,500"
+  }
+ ],
+ "blocks": [
+  {
+   "h2": "Before you come in",
+   "paras": [
+    "Let the hair grow for about two weeks. Skip the gym right after your wax.",
+    "Ask your therapist anything. Privacy comes first at Blispa."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How much is a Brazilian wax in Nairobi?",
+   "a": "At Blispa a full Brazilian wax costs KSh 2,500."
+  },
+  {
+   "q": "Do you wax men?",
+   "a": "Yes. The Manzilian wax for men costs KSh 2,500."
+  }
+ ],
+ "related": [
+  {
+   "href": "/waxing-nairobi-cbd/",
+   "label": "Waxing"
+  },
+  {
+   "href": "/brazilian-wax-nairobi/",
+   "label": "Brazilian wax"
+  },
+  {
+   "href": "/manzilian-wax-nairobi/",
+   "label": "Manzilian wax"
+  },
+  {
+   "href": "/price-list/",
+   "label": "Full price list"
+  }
+ ],
+ "waText": "Hi Blispa, I would like to book a waxing appointment."
+};
+---
+
+<ServicePage {...data} image={image} gallery={[g0, g1, g2]} />

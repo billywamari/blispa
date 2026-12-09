@@ -1,0 +1,91 @@
+---
+import ServicePage from "../components/ServicePage.astro";
+import image from "../assets/video-posters/bold-color.jpg";
+import g0 from "../assets/gallery/cut-01.jpg";
+import g1 from "../assets/gallery/fade-03.jpg";
+import g2 from "../assets/gallery/beard-01.jpg";
+const data = {
+ "title": "Hair Dye Price in Nairobi CBD",
+ "description": "How much is hair dye in Nairobi? At Blispa: plain dye KSh 1,000, beard dye KSh 1,000, half colour KSh 2,000, cut and colour KSh 3,000.",
+ "kicker": "Hair colour prices",
+ "h1": "Hair Dye Price in",
+ "h1Gold": "Nairobi CBD",
+ "hook": "Grey showing up before you are ready? Here is what colour costs.",
+ "intro": "A plain hair dye at Blispa Barbershop costs KSh 1,000. A fresh cut with colour costs KSh 3,000. Men and women get coloured at Blispa on Kenyatta Avenue.",
+ "imageAlt": "Hair colour at Blispa Barbershop Nairobi",
+ "serviceName": "Hair dye in Nairobi CBD",
+ "priceLow": 1000,
+ "priceHigh": 3000,
+ "prices": [
+  {
+   "name": "Plain dye",
+   "time": "30 min",
+   "price": "KSh 1,000"
+  },
+  {
+   "name": "Beard dye",
+   "time": "30 min",
+   "price": "KSh 1,000"
+  },
+  {
+   "name": "Half colour",
+   "time": "45 min",
+   "price": "KSh 2,000"
+  },
+  {
+   "name": "Fresh cut and colour",
+   "time": "60 min",
+   "price": "KSh 3,000"
+  },
+  {
+   "name": "Ladies haircut and colour",
+   "time": "60 min",
+   "price": "KSh 3,000"
+  }
+ ],
+ "blocks": [
+  {
+   "h2": "Black, brown or a bold colour?",
+   "paras": [
+    "Plain black dye covers grey in about 30 minutes.",
+    "Want blonde or a bold colour? Send a photo on WhatsApp and Blispa confirms the price first."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How much is hair dye for men in Nairobi?",
+   "a": "At Blispa a plain dye is KSh 1,000 and a fresh cut with colour is KSh 3,000."
+  },
+  {
+   "q": "How much is beard dye?",
+   "a": "Beard dye costs KSh 1,000."
+  },
+  {
+   "q": "How long does dye last?",
+   "a": "Most clients come back every three to four weeks."
+  }
+ ],
+ "related": [
+  {
+   "href": "/hair-colour-nairobi/",
+   "label": "Hair colour"
+  },
+  {
+   "href": "/grey-hair-dye-men-nairobi/",
+   "label": "Grey hair dye for men"
+  },
+  {
+   "href": "/beard-dye-nairobi/",
+   "label": "Beard dye"
+  },
+  {
+   "href": "/price-list/",
+   "label": "Full price list"
+  }
+ ],
+ "waText": "Hi Blispa, I would like to book a hair colour."
+};
+---
+
+<ServicePage {...data} image={image} gallery={[g0, g1, g2]} />

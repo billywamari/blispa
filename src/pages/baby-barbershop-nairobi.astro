@@ -1,0 +1,70 @@
+---
+import ServicePage from "../components/ServicePage.astro";
+import image from "../assets/gallery/cut-02.jpg";
+import g0 from "../assets/gallery/cut-02.jpg";
+import g1 from "../assets/gallery/interior-01.jpg";
+import g2 from "../assets/gallery/fade-01.jpg";
+const data = {
+ "title": "Baby Barbershop in Nairobi CBD",
+ "description": "A calm barbershop for babies and toddlers in Nairobi CBD. Patient Blispa barbers, clean tools and a parent beside the chair. Book on WhatsApp.",
+ "kicker": "Babies and toddlers",
+ "h1": "A Baby Barbershop in",
+ "h1Gold": "Nairobi CBD",
+ "hook": "Is your baby ready for a first haircut but you are not ready for the tears?",
+ "intro": "Blispa barbers cut babies and toddlers in Superior Centre, Kenyatta Avenue. They go slowly, use quiet clippers and keep a parent beside the chair the whole time.",
+ "imageAlt": "Baby haircut at Blispa Barbershop Nairobi",
+ "serviceName": "Baby haircut in Nairobi CBD",
+ "prices": [],
+ "priceNote": "Send your child's age on WhatsApp and Blispa confirms the price before you come in.",
+ "blocks": [
+  {
+   "h2": "How Blispa makes it easy",
+   "paras": [
+    "Come in the morning when the shop is quiet. Bring a snack or a favourite toy.",
+    "The barber starts with scissors and moves to clippers only if your child is calm."
+   ]
+  },
+  {
+   "h2": "Father and son in one visit",
+   "paras": [
+    "Book two chairs and get cut side by side. Kids copy dad and sit still."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Do you cut babies' hair at Blispa?",
+   "a": "Yes. Blispa barbers cut babies and toddlers with a parent beside the chair."
+  },
+  {
+   "q": "What age can a baby get a first haircut?",
+   "a": "Any age once the hair gets in the eyes. Most parents come between one and two years."
+  },
+  {
+   "q": "Can a barber come home for my baby?",
+   "a": "Yes. Send your location on WhatsApp for a home visit quote."
+  }
+ ],
+ "related": [
+  {
+   "href": "/kids-haircut-nairobi/",
+   "label": "Kids haircuts"
+  },
+  {
+   "href": "/kids-first-haircut-nairobi/",
+   "label": "First haircut"
+  },
+  {
+   "href": "/home-barber-nairobi/",
+   "label": "Home visits"
+  },
+  {
+   "href": "/price-list/",
+   "label": "Full price list"
+  }
+ ],
+ "waText": "Hi Blispa, I would like to book a haircut for my baby."
+};
+---
+
+<ServicePage {...data} image={image} gallery={[g0, g1, g2]} />

@@ -1,0 +1,96 @@
+---
+import ServicePage from "../components/ServicePage.astro";
+import image from "../assets/video-posters/facial-selfcare.jpg";
+import g0 from "../assets/gallery/gallery-10.jpg";
+import g1 from "../assets/gallery/interior-02.jpg";
+import g2 from "../assets/gallery/gallery-11.jpg";
+const data = {
+ "title": "Facial Price in Nairobi CBD",
+ "description": "How much is a facial in Nairobi? At Blispa: steaming KSh 1,000, scrub and mask KSh 1,500, full facial KSh 2,500. For men and women.",
+ "kicker": "Facial prices",
+ "h1": "Facial Price in",
+ "h1Gold": "Nairobi CBD",
+ "hook": "Is your face as tired as your week? A facial fixes that in 30 minutes.",
+ "intro": "A full facial at Blispa Barbershop and Spa costs KSh 2,500. A steaming session costs KSh 1,000. Men and women book facials at Blispa on Kenyatta Avenue.",
+ "imageAlt": "Facial at Blispa Spa Nairobi CBD",
+ "serviceName": "Facial in Nairobi CBD",
+ "priceLow": 1000,
+ "priceHigh": 2500,
+ "prices": [
+  {
+   "name": "Steaming",
+   "time": "30 min",
+   "price": "KSh 1,000"
+  },
+  {
+   "name": "Scrub and steaming",
+   "time": "45 min",
+   "price": "KSh 1,500"
+  },
+  {
+   "name": "Scrub and mask",
+   "time": "60 min",
+   "price": "KSh 1,500"
+  },
+  {
+   "name": "Full facial",
+   "time": "30 min",
+   "price": "KSh 2,500"
+  }
+ ],
+ "blocks": [
+  {
+   "h2": "Which facial should you pick?",
+   "paras": [
+    "Oily skin or blocked pores? Start with scrub and steaming.",
+    "Dull skin before an event? Book the full facial."
+   ]
+  },
+  {
+   "h2": "Facials for men",
+   "paras": [
+    "Razor bumps and shaving rash calm down faster with a regular facial. Many Blispa clients add one after a shave."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How much is a facial in Nairobi?",
+   "a": "At Blispa a full facial is KSh 2,500 and steaming is KSh 1,000."
+  },
+  {
+   "q": "How much is a facial for men?",
+   "a": "The same prices apply to men and women. A full facial is KSh 2,500."
+  },
+  {
+   "q": "How often should I get a facial?",
+   "a": "Once a month suits most people."
+  }
+ ],
+ "related": [
+  {
+   "href": "/facial-nairobi/",
+   "label": "Facials"
+  },
+  {
+   "href": "/mens-facial-nairobi/",
+   "label": "Facial for men"
+  },
+  {
+   "href": "/steam-facial-nairobi/",
+   "label": "Steam facial"
+  },
+  {
+   "href": "/spa-prices-nairobi/",
+   "label": "Spa prices"
+  },
+  {
+   "href": "/price-list/",
+   "label": "Full price list"
+  }
+ ],
+ "waText": "Hi Blispa, I would like to book a facial."
+};
+---
+
+<ServicePage {...data} image={image} gallery={[g0, g1, g2]} />

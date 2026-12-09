@@ -46,3 +46,11 @@ body {
 .border-gold-gradient {
   border-image: linear-gradient(115deg, #8a5e1b, #e8c15c, #8a5e1b) 1;
 }
+/* Wider desktop layout: content uses about 85% of the screen on large displays. */
+@media (min-width: 1280px) {
+  .max-w-6xl { max-width: 85vw; }
+  .max-w-4xl { max-width: min(62rem, 85vw); }
+}
+@media (min-width: 2000px) {
+  .max-w-6xl { max-width: 1700px; }
+}

@@ -1,0 +1,111 @@
+---
+import ServicePage from "../components/ServicePage.astro";
+import image from "../assets/video-posters/hands-massage.jpg";
+import g0 from "../assets/gallery/interior-02.jpg";
+import g1 from "../assets/gallery/gallery-06.jpg";
+import g2 from "../assets/gallery/gallery-07.jpg";
+const data = {
+ "title": "Massage Prices in Nairobi CBD",
+ "description": "Blispa massage prices in Nairobi CBD: back massage KSh 2,000, full body KSh 3,500, deep tissue KSh 4,500, couples from KSh 7,000. Book on WhatsApp.",
+ "kicker": "Massage price list",
+ "h1": "Massage Prices in",
+ "h1Gold": "Nairobi CBD",
+ "hook": "How much does a good massage cost in town? Less than a weekend of sore shoulders.",
+ "intro": "Blispa Spa is on Kenyatta Avenue, inside Superior Centre. A back massage at Blispa costs KSh 2,000 and a 60 minute full body massage costs KSh 3,500. Every price is on this page before you book.",
+ "imageAlt": "Massage therapist at Blispa Spa Nairobi CBD",
+ "serviceName": "Massage in Nairobi CBD",
+ "priceLow": 2000,
+ "priceHigh": 9000,
+ "prices": [
+  {
+   "name": "Back massage",
+   "time": "45 min",
+   "price": "KSh 2,000"
+  },
+  {
+   "name": "Body massage",
+   "time": "30 min",
+   "price": "KSh 3,000"
+  },
+  {
+   "name": "Full body massage",
+   "time": "60 min",
+   "price": "KSh 3,500"
+  },
+  {
+   "name": "Deep tissue massage",
+   "time": "80 min",
+   "price": "KSh 4,500"
+  },
+  {
+   "name": "Couples, two full body massages",
+   "time": "60 min",
+   "price": "KSh 7,000"
+  },
+  {
+   "name": "Couples, two deep tissue massages",
+   "time": "80 min",
+   "price": "KSh 9,000"
+  }
+ ],
+ "blocks": [
+  {
+   "h2": "Which massage fits your budget?",
+   "paras": [
+    "Short on time? The 45 minute back massage at KSh 2,000 works on the neck, shoulders and lower back.",
+    "Want the full reset? Book the 60 minute full body massage at KSh 3,500.",
+    "Knots that never leave? Deep tissue is 80 minutes at KSh 4,500. It is slower and firmer."
+   ]
+  },
+  {
+   "h2": "What is included in the price",
+   "paras": [
+    "A private room, a trained therapist, clean towels and oil. Coffee or juice while you wait. No hidden extras."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How much is a full body massage in Nairobi CBD?",
+   "a": "At Blispa a 60 minute full body massage costs KSh 3,500."
+  },
+  {
+   "q": "How much is a deep tissue massage at Blispa?",
+   "a": "An 80 minute deep tissue massage costs KSh 4,500."
+  },
+  {
+   "q": "How much is a couples massage?",
+   "a": "Two full body massages side by side cost KSh 7,000. Two deep tissue massages cost KSh 9,000."
+  },
+  {
+   "q": "Can I pay with M Pesa?",
+   "a": "Yes. Ask for the payment details on WhatsApp when you book."
+  }
+ ],
+ "related": [
+  {
+   "href": "/massage-nairobi-cbd/",
+   "label": "Massage in Nairobi CBD"
+  },
+  {
+   "href": "/couples-massage-nairobi/",
+   "label": "Couples massage"
+  },
+  {
+   "href": "/deep-tissue-massage-nairobi/",
+   "label": "Deep tissue massage"
+  },
+  {
+   "href": "/spa-prices-nairobi/",
+   "label": "Spa prices"
+  },
+  {
+   "href": "/price-list/",
+   "label": "Full price list"
+  }
+ ],
+ "waText": "Hi Blispa, I would like to book a massage."
+};
+---
+
+<ServicePage {...data} image={image} gallery={[g0, g1, g2]} />
