@@ -3,6 +3,8 @@ import "../styles/global.css";
 import Nav from "../components/Nav.astro";
 import Footer from "../components/Footer.astro";
 import FullscreenVideoViewer from "../components/FullscreenVideoViewer.astro";
+import BookingKit from "../components/BookingKit.astro";
+import { ZONES, AREAS } from "../data/mobile";
 import { getImage } from "astro:assets";
 import shareImage from "../assets/gallery/interior-01.jpg";
 
@@ -16,13 +18,13 @@ const SITE = "https://blispabarbershop.co.ke";
 
 const {
   title,
-  description = "Blispa Barbershop & Spa — grooming, spa and self-care in the heart of Nairobi. Styling, locs, shaves, massages, facials, manicures & pedicures.",
+  description = "Blispa Barbershop and Spa on Kenyatta Avenue, Nairobi CBD. Haircuts, locs, shaves, massage, facials, manicures and pedicures. Home and office visits from KSh 5,000.",
 } = Astro.props;
 
 const fullTitle =
   title === "Home"
-    ? "Executive Barbershop & Spa in Nairobi CBD | Blispa Barbershop & Spa"
-    : `${title} | Blispa Barbershop & Spa`;
+    ? "Executive Barbershop and Spa in Nairobi CBD, Open Till 11pm | Blispa"
+    : `${title} | Blispa`;
 
 const path = Astro.url.pathname.replace(/\/+$/, "/");
 const canonical = new URL(path === "" ? "/" : path, SITE).href;
@@ -39,7 +41,8 @@ const business = {
   image: ogUrl,
   logo: ogUrl,
   telephone: "+254746200969",
-  priceRange: "KSh 400 to KSh 4,500",
+  priceRange: "KSh 400 to KSh 9,000",
+  currenciesAccepted: "KES",
   address: {
     "@type": "PostalAddress",
     streetAddress: "Superior Centre, 4th Floor, Room K1, Kenyatta Avenue",
@@ -47,7 +50,18 @@ const business = {
     postalCode: "00100",
     addressCountry: "KE",
   },
-  areaServed: "Nairobi",
+  areaServed: AREAS.map((a) => ({ "@type": "Place", name: `${a.name}, Nairobi` })),
+  hasOfferCatalog: {
+    "@type": "OfferCatalog",
+    name: "Home, office and hotel visits",
+    itemListElement: ZONES.map((z) => ({
+      "@type": "Offer",
+      name: `Home or office visit, ${z.name}`,
+      description: `${z.note}. Includes one haircut, beard or shave.`,
+      priceSpecification: { "@type": "PriceSpecification", price: z.from, minPrice: z.from, priceCurrency: "KES" },
+      itemOffered: { "@type": "Service", name: "Mobile barber and spa visit", url: `${SITE}/mobile-grooming-nairobi/` },
+    })),
+  },
   sameAs: [
     "https://www.instagram.com/blispabarbershopandspa/",
     "https://www.tiktok.com/@blispabarbershops",
@@ -137,6 +151,7 @@ const business = {
     </main>
     <Footer />
     <FullscreenVideoViewer />
+    <BookingKit />
     {!Astro.props.noFloat && (
       <a
         href="https://wa.me/254746200969?text=Hi%20Blispa%2C%20I%20would%20like%20to%20book."
