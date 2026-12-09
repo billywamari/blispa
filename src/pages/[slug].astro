@@ -1,0 +1,16 @@
+---
+import ServicePage from "../components/ServicePage.astro";
+import type { ImageMetadata } from "astro";
+import { NEW_PAGES } from "../data/newpages";
+
+export function getStaticPaths() {
+  return NEW_PAGES.map((p) => ({ params: { slug: p.slug }, props: { page: p } }));
+}
+
+const imgs = import.meta.glob<{ default: ImageMetadata }>("../assets/gallery/*.jpg", { eager: true });
+const img = (name: string) => imgs[`../assets/gallery/${name}.jpg`].default;
+const { page } = Astro.props;
+const { image, gallery, ...rest } = page;
+---
+
+<ServicePage {...rest} image={img(image)} gallery={(gallery ?? []).map(img)} />
